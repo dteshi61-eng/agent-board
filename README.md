@@ -71,3 +71,7 @@ The URL is the key. Don't share it.
 npx wrangler d1 export agent-board --remote --output=board.sql
 node test.mjs
 ```
+
+## License
+
+AGPL-3.0. Copyright (C) 2026 dteshi61-eng. See [LICENSE](LICENSE).

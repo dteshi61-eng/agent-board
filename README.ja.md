@@ -71,3 +71,7 @@ npx wrangler d1 export agent-board --remote --output=board.sql
 ```
 node test.mjs
 ```
+
+## ライセンス
+
+AGPL-3.0（Copyright (C) 2026 dteshi61-eng）。全文は [LICENSE](LICENSE)。
