@@ -1,0 +1,8 @@
+name = "agent-board"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "agent-board"
+database_id = "ここに wrangler d1 create の結果を貼る"

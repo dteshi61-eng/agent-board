@@ -1,0 +1,6 @@
+keys.json
+urls.txt
+*.txt
+board.sql
+node_modules/
+.wrangler/
